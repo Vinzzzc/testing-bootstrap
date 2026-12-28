@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Posevia — Your moments, beautifully captured.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/nav.js" defer></script>
+</head>
+<body>
+  <!-- Section 1: Navigation Bar -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="Posevia Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+            <circle cx="12" cy="13" r="4"></circle>
+          </svg>
+        </span>
+        Posevia
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="templates.html">Templates</a></li>
+        <li><a href="filters.html">Filters</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="photobooth.html" class="btn btn-primary">Start Photobooth</a>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 2: Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-tagline">Posevia Digital Photobooth</p>
+          <h1 class="hero-title">Your moments,<br><span>beautifully captured.</span></h1>
+          <p class="hero-description">
+            Create beautiful photo memories with our curated templates, creative filters, and effortless online photobooth experience — solo or together in real time.
+          </p>
+          <div class="hero-actions">
+            <a href="photobooth.html" class="btn btn-primary btn-lg">Start Photobooth</a>
+            <a href="templates.html" class="btn btn-outline btn-lg">Explore Templates</a>
+          </div>
+          <div class="hero-trust">
+            <span class="hero-trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              No app download needed
+            </span>
+            <span class="hero-trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Host &amp; Guest live room
+            </span>
+            <span class="hero-trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              HD Strip &amp; IG Story export
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Photostrip preview">
+          <div class="preview-strip preview-strip--primary">
+            <div class="preview-strip-frames">
+              <div class="preview-frame" style="background-image: url('gambar/bg-fotostrip.jpg');"></div>
+              <div class="preview-frame" style="background-image: url('gambar/bg-fotostrip2.jpg');"></div>
+              <div class="preview-frame" style="background-image: url('gambar/bg-fotostrip3.jpg');"></div>
+            </div>
+            <div class="preview-strip-footer">Posevia Booth</div>
+          </div>
+          <div class="preview-strip preview-strip--secondary">
+            <div class="preview-strip-frames">
+              <div class="preview-frame" style="background-image: url('gambar/bg-fotostrip4.jpg');"></div>
+              <div class="preview-frame" style="background-image: url('gambar/bg-fotostrip5.jpg');"></div>
+              <div class="preview-frame" style="background-image: url('gambar/bg-fotostrip6.jpg');"></div>
+            </div>
+            <div class="preview-strip-footer">Classic Strip</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Featured Templates -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Templates</span>
+          <h2 class="section-title">Featured Templates</h2>
+          <p class="section-subtitle">Curated photostrip styles crafted for every mood, story, and celebration.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="template-card">
+            <div class="template-thumb" style="background-image: url('gambar/bg-fotostrip.jpg');">
+              <span class="badge">Featured</span>
+            </div>
+            <div class="template-body">
+              <div class="template-meta">
+                <h3>Classic Editorial</h3>
+                <span class="badge">Minimalist</span>
+              </div>
+              <p>Timeless clean frame designed to keep every expression in focus.</p>
+              <a href="photobooth.html?template=gambar/bg-fotostrip.jpg" class="btn btn-outline">Use Template</a>
+            </div>
+          </article>
+
+          <article class="template-card">
+            <div class="template-thumb" style="background-image: url('gambar/bg-fotostrip2.jpg');">
+              <span class="badge">Popular</span>
+            </div>
+            <div class="template-body">
+              <div class="template-meta">
+                <h3>Warm Nostalgia</h3>
+                <span class="badge">Vintage</span>
+              </div>
+              <p>Soft vintage backdrop ideal for couple sessions and cozy memories.</p>
+              <a href="photobooth.html?template=gambar/bg-fotostrip2.jpg" class="btn btn-outline">Use Template</a>
+            </div>
+          </article>
+
+          <article class="template-card">
+            <div class="template-thumb" style="background-image: url('gambar/bg-fotostrip3.jpg');">
+              <span class="badge">New</span>
+            </div>
+            <div class="template-body">
+              <div class="template-meta">
+                <h3>Retro Film Strip</h3>
+                <span class="badge">Retro</span>
+              </div>
+              <p>Analog-inspired border for playful moments with friends.</p>
+              <a href="photobooth.html?template=gambar/bg-fotostrip3.jpg" class="btn btn-outline">Use Template</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-cta">
+          <a href="templates.html" class="btn btn-navy btn-lg">Explore All Templates</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Features -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Features</span>
+          <h2 class="section-title">Everything you need for a studio-grade strip</h2>
+          <p class="section-subtitle">Built to feel effortless, creative, and private directly in your browser.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+            </div>
+            <h3>Creative Photo Templates</h3>
+            <p>Choose from curated image backdrops and clean solid color frames synced live with your room partner.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line></svg>
+            </div>
+            <h3>Beautiful Photo Filters</h3>
+            <p>Natural, Vintage, Film, Warm, Cool, Black &amp; White, and Soft tones applied instantly to your preview.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 7l-7 5 7 5V7z"></path><rect x="1" y="5" width="15" height="14" rx="2"></rect></svg>
+            </div>
+            <h3>Real-Time Camera Preview</h3>
+            <p>Split Host &amp; Guest live camera view powered by WebRTC PeerJS with synchronized countdown timers.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+            </div>
+            <h3>Easy Photo Sharing</h3>
+            <p>Export a single vertical strip or a ready-to-post 1080×1920 Instagram Story collage in one click.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            </div>
+            <h3>High-Quality Photo Export</h3>
+            <p>Rendered directly in your browser canvas for crisp PNG downloads with zero server upload required.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            </div>
+            <h3>Privacy First</h3>
+            <p>Your photos are processed locally in your browser and never stored on our servers without consent.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: How It Works -->
+    <section id="how-it-works" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Workflow</span>
+          <h2 class="section-title">How It Works</h2>
+          <p class="section-subtitle">Three simple steps from opening your browser to downloading your strip.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="step-card">
+            <span class="step-number">1</span>
+            <h3>Choose Your Style</h3>
+            <p>Create or join a room, then pick your favorite Posevia template and camera filter.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number">2</span>
+            <h3>Capture Your Moments</h3>
+            <p>Pose with the synchronized 4-shot countdown timer and watch both cameras in real time.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number">3</span>
+            <h3>Download &amp; Share</h3>
+            <p>Decorate with stickers, preview the final result, and export in HD strip or Story format.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Gallery / Inspiration -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Gallery</span>
+          <h2 class="section-title">Style Inspiration</h2>
+          <p class="section-subtitle">Explore the curated backdrop collection available inside Posevia Booth.</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="gallery-item" style="background-image: url('gambar/bg-fotostrip.jpg');" role="img" aria-label="Posevia backdrop 1"></div>
+          <div class="gallery-item" style="background-image: url('gambar/bg-fotostrip4.jpg');" role="img" aria-label="Posevia backdrop 2"></div>
+          <div class="gallery-item" style="background-image: url('gambar/bg-fotostrip5.jpg');" role="img" aria-label="Posevia backdrop 3"></div>
+          <div class="gallery-item" style="background-image: url('gambar/bg-fotostrip6.jpg');" role="img" aria-label="Posevia backdrop 4"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Pricing -->
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Pricing</span>
+          <h2 class="section-title">Simple, transparent plans</h2>
+          <p class="section-subtitle">Start capturing for free today. Premium features are planned for future release.</p>
+        </div>
+
+        <div class="grid-2" style="max-width: 820px; margin: 0 auto;">
+          <div class="pricing-card">
+            <span class="pricing-tier">Free</span>
+            <div class="pricing-price">Rp 0 <span>/ forever</span></div>
+            <p style="font-size: 0.9rem; color: var(--gray-muted);">Everything you need to start your Posevia session.</p>
+            <ul class="pricing-list">
+              <li>Host &amp; Guest live room (PeerJS)</li>
+              <li>All 6 curated backdrop templates</li>
+              <li>7 real-time camera filters</li>
+              <li>Real-time synced stickers</li>
+              <li>HD Single Strip &amp; IG Story export</li>
+            </ul>
+            <a href="photobooth.html" class="btn btn-outline btn-lg">Start for Free</a>
+          </div>
+
+          <div class="pricing-card pricing-card--featured">
+            <span class="pricing-tier">Premium — Coming Soon</span>
+            <div class="pricing-price">TBA <span>/ month</span></div>
+            <p style="font-size: 0.9rem; color: var(--gray-muted);">For creators, events, and branded digital photobooths.</p>
+            <ul class="pricing-list">
+              <li>Exclusive editorial &amp; seasonal templates</li>
+              <li>Custom event watermarks &amp; logos</li>
+              <li>Cloud gallery &amp; account sync</li>
+              <li>Favorite templates &amp; photo history</li>
+              <li>Priority support for events</li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-lg" disabled>Coming Soon</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Ready to capture your next favorite memory?</h2>
+          <p>Open the Posevia Booth, share your room code, and start taking photos together in seconds.</p>
+          <a href="photobooth.html" class="btn btn-primary btn-lg">Launch Posevia Booth</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 8: Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                <circle cx="12" cy="13" r="4"></circle>
+              </svg>
+            </span>
+            Posevia
+          </a>
+          <p>Your moments, beautifully captured. A modern digital photobooth experience crafted for the browser.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="photobooth.html">Start Photobooth</a></li>
+            <li><a href="templates.html">Templates</a></li>
+            <li><a href="filters.html">Filters</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Posevia</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="about.html#privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Privacy</h4>
+          <ul>
+            <li><span style="color:#CBD5E1; font-size:0.86rem;">Local browser processing</span></li>
+            <li><span style="color:#CBD5E1; font-size:0.86rem;">No server photo storage</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Posevia. All rights reserved.</span>
+        <span>Your moments, beautifully captured.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

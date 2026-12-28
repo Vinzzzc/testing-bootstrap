@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Posevia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/nav.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="Posevia Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+            <circle cx="12" cy="13" r="4"></circle>
+          </svg>
+        </span>
+        Posevia
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="templates.html">Templates</a></li>
+        <li><a href="filters.html">Filters</a></li>
+        <li><a href="index.html#how-it-works">How It Works</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="photobooth.html" class="btn btn-primary">Start Photobooth</a>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">About Us</span>
+        <h1>Our Story &amp; Philosophy</h1>
+        <p>Posevia reimagines the classic photobooth for the modern web — simple, editorial, and built for real-time connection.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="about-prose">
+          <div>
+            <h2>Cerita Posevia</h2>
+            <p>
+              Posevia lahir dari keinginan sederhana: membawa kehangatan dan keseruan photobooth fisik langsung ke dalam browser, sehingga siapa pun dapat mengabadikan momen bersama teman, pasangan, atau diri sendiri tanpa harus mengunduh aplikasi tambahan.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3>Visi</h3>
+              <p>Menjadi platform digital photobooth pilihan yang menghadirkan pengalaman fotografi editorial yang mudah diakses oleh semua orang.</p>
+            </div>
+            <div class="card">
+              <h3>Misi</h3>
+              <p>Menghadirkan template terkurasi, filter artistik, dan sistem koneksi real-time yang cepat, stabil, dan mengutamakan privasi pengguna.</p>
+            </div>
+          </div>
+
+          <div>
+            <h2>Filosofi Brand</h2>
+            <p>
+              Kami percaya setiap foto bukan sekadar gambar — melainkan cerita yang layak dirawat. Dengan pendekatan desain modern, minimalis, dan premium, Posevia menempatkan momen Anda sebagai pusat perhatian.
+            </p>
+          </div>
+
+          <div id="privacy" class="card" style="background-color: var(--soft-blue-tint); border-color: var(--soft-blue);">
+            <h3>Privacy &amp; Data Policy</h3>
+            <p>
+              Seluruh proses pengambilan foto, penerapan filter, dan ekspor gambar dilakukan secara lokal di browser Anda. Posevia tidak menyimpan foto pengguna ke server tanpa persetujuan eksplisit. Koneksi Host &amp; Guest menggunakan WebRTC (PeerJS) secara langsung antar perangkat.
+            </p>
+          </div>
+
+          <div class="section-cta" style="margin-top: 12px;">
+            <a href="photobooth.html" class="btn btn-primary btn-lg">Start Photobooth</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top: 0; border: none;">
+        <span>&copy; 2026 Posevia. All rights reserved.</span>
+        <span>Your moments, beautifully captured.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
